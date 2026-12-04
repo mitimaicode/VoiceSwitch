@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-12-03T02:10:09.523385+00:00",
+  "collected_at": "2026-12-04T04:12:41.847869+00:00",
   "repository": "mitimaicode/VoiceSwitch",
   "community": {
     "stars": 5,
@@ -9,7 +9,7 @@
     "open_issues_and_pull_requests": 2
   },
   "releases": {
-    "total_asset_downloads": 76,
+    "total_asset_downloads": 82,
     "items": [
       {
         "tag": "v0.5.0-beta",
@@ -19,13 +19,13 @@
         "assets": [
           {
             "name": "VoiceSwitch-0.5.0-beta-macos-arm64.dmg",
-            "downloads": 20,
+            "downloads": 21,
             "size": 754362,
             "updated_at": "2026-09-21T17:23:01Z"
           },
           {
             "name": "VoiceSwitch-0.5.0-beta-macos-arm64.dmg.sha256",
-            "downloads": 2,
+            "downloads": 3,
             "size": 105,
             "updated_at": "2026-09-21T17:23:00Z"
           },
@@ -37,7 +37,7 @@
           },
           {
             "name": "VoiceSwitch-0.5.0-beta-macos-arm64.zip.sha256",
-            "downloads": 0,
+            "downloads": 1,
             "size": 105,
             "updated_at": "2026-09-21T17:23:00Z"
           },
@@ -49,7 +49,7 @@
           },
           {
             "name": "VoiceSwitch-Server-0.5.0-beta-linux-x86_64.tar.gz.sha256",
-            "downloads": 1,
+            "downloads": 2,
             "size": 116,
             "updated_at": "2026-09-21T17:23:01Z"
           }
@@ -227,13 +227,13 @@
         "assets": [
           {
             "name": "VoiceSwitch-0.1.0-beta.1-macos-arm64.zip",
-            "downloads": 1,
+            "downloads": 2,
             "size": 176467,
             "updated_at": "2026-07-27T12:48:53Z"
           },
           {
             "name": "VoiceSwitch-0.1.0-beta.1-macos-arm64.zip.sha256",
-            "downloads": 1,
+            "downloads": 2,
             "size": 155,
             "updated_at": "2026-07-27T12:48:53Z"
           }
