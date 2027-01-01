@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-12-31T10:49:24.961325+00:00",
+  "collected_at": "2027-01-01T10:59:35.431593+00:00",
   "repository": "mitimaicode/VoiceSwitch",
   "community": {
     "stars": 5,
@@ -9,7 +9,7 @@
     "open_issues_and_pull_requests": 2
   },
   "releases": {
-    "total_asset_downloads": 84,
+    "total_asset_downloads": 85,
     "items": [
       {
         "tag": "v0.5.0-beta",
@@ -31,7 +31,7 @@
           },
           {
             "name": "VoiceSwitch-0.5.0-beta-macos-arm64.zip",
-            "downloads": 0,
+            "downloads": 1,
             "size": 420134,
             "updated_at": "2026-09-21T17:23:01Z"
           },
